@@ -6,6 +6,7 @@ A file that contains CSE 163 Project Exploration
 Data Visualization testing code that confirms the
 validity of visualizations that answer RQ1
 """
+
 import pandas as pd
 
 from data_visualizations import (
