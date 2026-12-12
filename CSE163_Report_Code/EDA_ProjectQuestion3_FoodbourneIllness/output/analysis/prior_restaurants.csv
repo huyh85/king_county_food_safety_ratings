@@ -1,0 +1,32 @@
+source_url,Business_ID,food_business,total_inspections,has_prior_red,red_rate,mean_score
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2024-outbreaks/2024-02-01-ihop,PFE-PR-3128773,IHOP,2,False,0.0,2.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2024-outbreaks/2024-03-04-zobel-ethiopian-cuisine,PFE-PR-3135598,Zobel Ethiopian Cuisine,3,True,1.0,34.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2024-outbreaks/2024-07-12-wonder-bar-sports-bar,PFE-PR-3142151,Wonder Coffee and Sports Bar,2,True,1.0,41.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2025-outbreaks/2025-07-01-lams-seafood,PFE-PR-3131521,Lam's Seafood Market,4,True,0.5,9.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2025-outbreaks/2025-07-01-lams-seafood,PFE-PR-3133950,Lam's Seafood Market,4,True,0.25,7.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2025-outbreaks/2025-07-01-lams-seafood,PFE-PR-3133951,Lam's Seafood Market,2,False,0.0,0.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2025-outbreaks/2025-07-21-taste-of-yemen,PFE-PR-3140772,Taste of Yemen,1,False,0.0,2.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2025-outbreaks/2025-10-18-seastar-restaurant,PFE-PR-3135509,Seastar Restaurant & Raw Bar in Bellevue,1,True,1.0,33.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2025-outbreaks/2025-11-24-tokyo-stop-teriyaki,PFE-PR-3132267,Tokyo Stop Teriyaki,2,True,0.5,11.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2025-outbreaks/2025-11-24-tokyo-stop-teriyaki,PFE-PR-3139758,Tokyo Stop Teriyaki,1,False,0.0,5.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-01-08-birrieria-tijuana,PFE-PR-3127958,Birrieria Tijuana and Carnita’s Mr. Porky Taqueria,3,True,1.0,32.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-01-08-birrieria-tijuana,PFE-PR-3149882,Birrieria Tijuana and Carnita’s Mr. Porky Taqueria,2,True,0.5,7.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-01-08-birrieria-tijuana,PFE-PR-3150125,Birrieria Tijuana and Carnita’s Mr. Porky Taqueria,1,False,0.0,0.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-03-03-how-to-cook-a-wolf,PFE-PR-3135007,How to Cook a Wolf,3,True,0.6666666666666666,3.3333333333333335
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-03-12-bobae-korean-noodle-house-and-bar,PFE-PR-3129042,Bobae Korean Noodle House & Bar,2,True,0.5,7.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-03-12-bobae-korean-noodle-house-and-bar,PFE-PR-3130274,Bobae Korean Noodle House & Bar,3,True,1.0,21.666666666666668
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-03-12-bobae-korean-noodle-house-and-bar,PFE-PR-3134924,Bobae Korean Noodle House & Bar,2,True,0.5,5.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-03-16-13-coins,PFE-PR-3129461,13 Coins,3,True,0.3333333333333333,6.666666666666667
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-05-16-sushi-ayce,PFE-PR-3129946,Sushi%AYCE/All You Can Eat,3,True,0.6666666666666666,16.666666666666668
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-07-13-i-love-sushi,PFE-PR-3129580,I Love Sushi on Lake Bellevue,3,True,0.3333333333333333,14.333333333333334
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-07-28-outsider-bbq-beer-garden,PFE-PR-3144240,Outsider BBQ & Beer Garden,2,False,0.0,0.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-08-06-nikkis-restaurant-lounge,PFE-PR-3129852,Nikki's Restaurant & Lounge,2,True,1.0,17.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-09-24-cho-dang-tofu,PFE-PR-3128907,Cho Dang Tofu,1,False,0.0,0.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-09-24-cho-dang-tofu,PFE-PR-3129137,Cho Dang Tofu,1,True,1.0,25.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-09-24-cho-dang-tofu,PFE-PR-3129338,Cho Dang Tofu,2,True,0.5,16.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-09-24-cho-dang-tofu,PFE-PR-3129346,Cho Dang Tofu,2,False,0.0,6.5
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-09-24-cho-dang-tofu,PFE-PR-3130533,Cho Dang Tofu,3,True,0.3333333333333333,16.666666666666668
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-09-24-cho-dang-tofu,PFE-PR-3133519,Cho Dang Tofu,1,False,0.0,3.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-09-24-cho-dang-tofu,PFE-PR-3135405,Cho Dang Tofu,1,True,1.0,25.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-09-24-cho-dang-tofu,PFE-PR-3144249,Cho Dang Tofu,3,True,0.3333333333333333,5.0
+https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/foodborne-illness-outbreaks/2026-outbreaks/2026-09-24-cho-dang-tofu,PFE-PR-3147640,Cho Dang Tofu,3,True,0.6666666666666666,15.0
