@@ -1,5 +1,8 @@
 # king_county_food_safety_ratings
 
+'EDA_Code' are code compose by each individual, while 'CSE163_Report_Code' are code after harmonized by the group which can be run locally on device or Jupyter Hub.
+  
+
 The following files contains the source code for result of the paper "FOOD: Food Observations, Opinions, and Disease". The paper explores the King County's Public Health Food Safety Dataset and how does the dataset and answering the following questions:
 
 RQ1: How have food safety inspection scores and violation rates changed across ZIP codes in King County between 2021 and 2025?
