@@ -14,6 +14,8 @@ The following dataset will automatically download via python files, thus a compu
 
 ### For RQ1: How have food safety inspection scores and violation rates changed across ZIP codes in King County between 2021 and 2025?
 
+All python files and expected output are located in subfolder 'EDA_ProjectQuestion1_FoodSafetyRatings'
+
 1. 'a_inspection_eda.py' to inspect the eda file
 2. 'b_data_cleanup.py' to clean up the King County's file and execute the clean dataset
 3. 'c_variable_visualization.py' to execute graphs for analysis
@@ -21,14 +23,18 @@ The following dataset will automatically download via python files, thus a compu
 
 ### For RQ2: Do restaurants in the same geographical region have better food safety inspection scores and also receive higher customer ratings?
 
+All python files and expected output are located in subfolder 'EDA_ProjectQuestion2_FoodRatings'
+
 1. 'a_GoogleMaps.py' to inspect, merged and compose data merged file
 2. Optional: 'test_GoogleMaps.py' to test the function of the Google Maps file
 
 ### For RQ3: What patterns in the frequency, type, and severity of food safety violations are observed in restaurants within two years before reported foodborne illness outbreaks, and how do their inspection outcomes compare with overall King County inspections?
+
+All python files and expected output are located in subfolder 'EDA_ProjectQuestion3_FoodbourneIllness'
 
 1. 'a_outbreak_inspection.py' to inspect and compute output for the RQ question
 2. 'b_outbreak_analysis.py' to execute the analysis for the research question
 3. Optional 'test_outbreak_inspection.py' to test the function of the Outbreak file
 
 
-Thank you!
+Thank you, and have fun!
