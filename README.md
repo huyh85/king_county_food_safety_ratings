@@ -9,4 +9,6 @@ RQ3: What patterns in the frequency, type, and severity of food safety violation
 Before running any python files, the following dataset needed to be download:
 1. The King County's Food Establishment Inspection Data (Accessed on: Oct 27th, 2026)
 2. The Google Local Data (2021) (Accessed on: Oct 27th, 2026)
-3. Foodborne illness outbreaks (Accessed on: Oct 27th, 2026
+
+The following dataset will automatically download via python files, thus a computer with access to internet is needed.
+1. Foodborne illness outbreaks (Accessed on: Oct 27th, 2026
